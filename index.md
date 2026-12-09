@@ -1,6 +1,6 @@
 # Privacy Policy for Merite
 
-**Last updated:** June 06, 2026
+**Last updated:** December 09, 2026
 
 This Privacy Policy describes how Merite ("we," "us," or "our") collects, uses, and discloses information when you use our mobile application (the "App").
 
@@ -29,11 +29,19 @@ Merite offers optional in-app purchases and subscriptions through Apple's in-app
 
 RevenueCat may process purchase-related information, such as product identifiers, transaction status, subscription status, and anonymous app user identifiers, as needed to provide premium access. **Merite does not collect or store your payment card details.** Payments are handled by Apple.
 
+### E. Crash Reporting and Diagnostics
+To maintain app stability and diagnose technical issues, we use **Sentry** (hosted on servers in the European Union) for crash reporting and error tracking.
+
+When a crash or unexpected error occurs, Sentry may receive anonymous technical diagnostic data, including stack traces, error details, device model, iOS version, app version, device locale, premium access status, an anonymous installation identifier, and non-personal technical breadcrumbs (such as general app events leading up to the error).
+
+**Important:** We configure Sentry with strict privacy safeguards — IP address storage, geographic location data, default personal information collection, screenshots, and UI view hierarchy capture are disabled. We do not send Sentry your task titles, task notes, blocked app selections, or browsing history.
+
 ## 4. Third-Party Services
 We use the following third-party services:
 
 * **TelemetryDeck** for privacy-focused usage analytics.
 * **RevenueCat** for in-app purchase and subscription management.
+* **Sentry** for anonymous crash reporting and error diagnostics.
 
 The App does not integrate with third-party advertising networks or data brokers. We do not sell your personal data or share it for third-party advertising.
 
